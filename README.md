@@ -17,3 +17,4 @@ Here are some ideas to get you started:
 ## Perfil ainda em construção
 💻👩‍🎓
 
+![akalkalkla](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXRicG9jaTRjcGtkcWg4aTNvZ3hmZDlxdDVlbThscTB5NTBldmI1NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/RgutegYIHk2Nhxj4m5/giphy.gif)
